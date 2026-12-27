@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pantrix.analytics",
+    "module": "pantrix-inspector-noop",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-inspector-noop-1.0.0.aar",
+          "url": "pantrix-inspector-noop-1.0.0.aar",
+          "size": 4694,
+          "sha512": "8fb8dadd6017153f3c8fcfa431bd82ec2638a039d3f1ea67caf46d685d5df23038fabdedaf65369937056fa96961d8b94f12af8e68dd78d438131def0d28aefe",
+          "sha256": "32477ace8a458e57a02d664089912fa218a816bfa9a6aae450fa63542b638484",
+          "sha1": "2dd909fd0c827e5a28e8712f372cba2247b1ac5b",
+          "md5": "79b5094ddb67623d4611f488308beef1"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-inspector-noop-1.0.0.aar",
+          "url": "pantrix-inspector-noop-1.0.0.aar",
+          "size": 4694,
+          "sha512": "8fb8dadd6017153f3c8fcfa431bd82ec2638a039d3f1ea67caf46d685d5df23038fabdedaf65369937056fa96961d8b94f12af8e68dd78d438131def0d28aefe",
+          "sha256": "32477ace8a458e57a02d664089912fa218a816bfa9a6aae450fa63542b638484",
+          "sha1": "2dd909fd0c827e5a28e8712f372cba2247b1ac5b",
+          "md5": "79b5094ddb67623d4611f488308beef1"
+        }
+      ]
+    }
+  ]
+}

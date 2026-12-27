@@ -1,0 +1,90 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pantrix.analytics",
+    "module": "pantrix-widget",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-widget-1.0.0.aar",
+          "url": "pantrix-widget-1.0.0.aar",
+          "size": 36666,
+          "sha512": "1ca8bab42e48b7171875723fcf12bab1df7c41786d45695b4d5fd3edd6ac667e534339c23f45eb5cac529567ff2d9e43766b8e737b4adcb1b74379bfc80cef5a",
+          "sha256": "b548efdef6a59b0e2be26bf4dc2a4d499e96b0afefd8e985f2450107f3073b32",
+          "sha1": "72cc3ff87faab36d3d08e5c00b702b8044639538",
+          "md5": "9f6df02aa67998b84e9060c617f4d10f"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-widget-1.0.0.aar",
+          "url": "pantrix-widget-1.0.0.aar",
+          "size": 36666,
+          "sha512": "1ca8bab42e48b7171875723fcf12bab1df7c41786d45695b4d5fd3edd6ac667e534339c23f45eb5cac529567ff2d9e43766b8e737b4adcb1b74379bfc80cef5a",
+          "sha256": "b548efdef6a59b0e2be26bf4dc2a4d499e96b0afefd8e985f2450107f3073b32",
+          "sha1": "72cc3ff87faab36d3d08e5c00b702b8044639538",
+          "md5": "9f6df02aa67998b84e9060c617f4d10f"
+        }
+      ]
+    }
+  ]
+}
