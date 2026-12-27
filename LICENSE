@@ -1,0 +1,79 @@
+PANTRIX SDK LICENSE
+
+Copyright (c) 2026 Pantrix. All rights reserved.
+
+The Pantrix SDK (the "SDK") is proprietary software. It is licensed, not sold. By adding it to
+an application, copying it or using it in any way, you accept these terms. If you do not accept
+them, do not use the SDK.
+
+1. WHAT THE SDK IS
+
+   The compiled Pantrix libraries, native libraries and Gradle plugin that Pantrix publishes, and
+   the documentation that comes with them. The SDK's source code is not part of what is licensed
+   here and no right to it is granted.
+
+2. WHAT YOU MAY DO
+
+   Pantrix grants you a non-exclusive, non-transferable, non-sublicensable, worldwide licence,
+   free of charge, to:
+
+   a. add the SDK, in the compiled form Pantrix publishes, to applications you develop or that are
+      developed for you, and to run it there;
+   b. distribute the SDK to the users of those applications, only as an inseparable part of them;
+   c. let your build tools process it as part of building those applications (for example R8
+      shrinking and obfuscation), and keep the copies your builds and backups need.
+
+3. WHAT YOU MAY NOT DO
+
+   Unless Pantrix has agreed in writing, you may not:
+
+   a. publish, share, sell, rent or sublicense the SDK on its own, or offer it from a repository
+      or mirror that others can use;
+   b. modify the SDK or create works derived from it, beyond what section 2(c) allows;
+   c. decompile, disassemble or reverse engineer the SDK, or try to obtain its source code, except
+      to the extent that the law gives you that right and does not let a contract take it away;
+   d. remove or change a copyright, licence or attribution notice in it;
+   e. use it to build a product or service that does the same job as Pantrix.
+
+4. OWNERSHIP
+
+   The SDK, every copy of it and all rights in it belong to Pantrix and its licensors. All rights
+   not expressly granted here are reserved. The names and logos of Pantrix are not licensed.
+
+5. THIRD-PARTY SOFTWARE
+
+   Parts of the SDK come from open-source projects and remain under their own licences. They are
+   listed, with those licences, in THIRD-PARTY-NOTICES.txt. Nothing in this licence limits the
+   rights those licences give you in those parts. Libraries the SDK depends on but does not
+   contain are licensed to you by their own authors.
+
+6. YOUR USERS' DATA
+
+   The SDK sends what it collects only to the server address you configure. You decide what it
+   collects and when it starts, and you are responsible for telling your users, for obtaining any
+   consent the law requires, and for the data on that server.
+
+7. TERMINATION
+
+   This licence ends if you break its terms and do not put that right within 30 days of being
+   told. When it ends, stop using the SDK and do not include it in new versions of your
+   applications. Copies of your applications already installed by their users may keep running.
+   Sections 3, 4, 8 and 9 continue to apply.
+
+8. NO WARRANTY
+
+   THE SDK IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE
+   AND NON-INFRINGEMENT, TO THE EXTENT THE LAW ALLOWS.
+
+9. LIMITATION OF LIABILITY
+
+   TO THE EXTENT THE LAW ALLOWS, PANTRIX IS NOT LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+   CONSEQUENTIAL OR PUNITIVE DAMAGES, NOR FOR LOST PROFITS, REVENUE OR DATA, ARISING FROM THE SDK
+   OR THIS LICENCE, WHATEVER THE LEGAL THEORY AND EVEN IF IT WAS TOLD THEY WERE POSSIBLE.
+
+10. OTHER AGREEMENTS AND EARLIER VERSIONS
+
+    If you have a signed agreement with Pantrix that covers the SDK, that agreement prevails where
+    the two differ. Versions of the SDK published before 1.0.0 stay under the licence they were
+    published with.
