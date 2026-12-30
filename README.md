@@ -86,7 +86,7 @@ dependencyResolutionManagement {
         // The Pantrix SDK
         exclusiveContent {
             forRepository { maven { url = uri("https://maven.pantrixapp.com") } }
-            filter { includeGroupByRegex("com\\.pantrix.*") }
+            filter { includeGroupByRegex("com\\.pantrix(\\..*)?") }
         }
     }
 }
@@ -106,7 +106,7 @@ pluginManagement {
         mavenCentral()
         exclusiveContent {
             forRepository { maven { url = uri("https://maven.pantrixapp.com") } }
-            filter { includeGroupByRegex("com\\.pantrix.*") }
+            filter { includeGroupByRegex("com\\.pantrix(\\..*)?") }
         }
     }
 }
