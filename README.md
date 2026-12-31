@@ -5,7 +5,7 @@ observability SDK (analytics + performance + crash/ANR + HTTP) that ships as a s
 plus optional add-ons. Events are uploaded **only to the backend URL you configure** — never to
 Pantrix or any third party. This single file is everything you need to integrate.
 
-- **Current version:** `1.0.0`
+- **Current version:** `1.0.1`
 - **Group id:** `com.pantrix.analytics`
 - **Your app needs:** `minSdk` 24 (Android 7) or higher · `compileSdk` 36 · Android Gradle plugin 8.9.1 or later ·
   Kotlin 2.2 or later
@@ -52,7 +52,7 @@ Pantrix or any third party. This single file is everything you need to integrate
 
 ## 1. Artifacts
 
-Everything shares one version (`1.0.0`). The **fused SDK** is the only required
+Everything shares one version (`1.0.1`). The **fused SDK** is the only required
 dependency; the rest are opt-in add-ons. The right-hand column lists the **peer libraries you must
 also have** (they're `compileOnly` in the SDK).
 
@@ -121,7 +121,7 @@ The fused SDK is the only thing required to start collecting:
 ```kotlin
 // build.gradle.kts (app)
 dependencies {
-    val pantrix = "1.0.0"
+    val pantrix = "1.0.1"
 
     // Required.
     implementation("com.pantrix.analytics:pantrix-sdk:$pantrix")
@@ -402,7 +402,7 @@ Ktor `compileOnly`):
 
 ```kotlin
 dependencies {
-    implementation("com.pantrix.analytics:pantrix-ktor:1.0.0")
+    implementation("com.pantrix.analytics:pantrix-ktor:1.0.1")
 
     // Peer dependencies you must provide:
     implementation("io.ktor:ktor-client-core:<your-ktor-version>")
@@ -439,7 +439,7 @@ Add `pantrix-compose` **plus Jetpack Compose** (the module declares Compose `com
 
 ```kotlin
 dependencies {
-    implementation("com.pantrix.analytics:pantrix-compose:1.0.0")
+    implementation("com.pantrix.analytics:pantrix-compose:1.0.1")
 
     // Peer dependencies you must provide (use a Compose BOM to align versions):
     implementation(platform("androidx.compose:compose-bom:<your-bom>"))
@@ -473,7 +473,7 @@ Add `pantrix-compose-navigation` **plus Compose and Navigation-Compose** (declar
 
 ```kotlin
 dependencies {
-    implementation("com.pantrix.analytics:pantrix-compose-navigation:1.0.0")
+    implementation("com.pantrix.analytics:pantrix-compose-navigation:1.0.1")
 
     // Peer dependencies you must provide:
     implementation(platform("androidx.compose:compose-bom:<your-bom>"))
@@ -506,7 +506,7 @@ Add `pantrix-compose-navigation3` **plus Compose and Navigation 3** (declared `c
 
 ```kotlin
 dependencies {
-    implementation("com.pantrix.analytics:pantrix-compose-navigation3:1.0.0")
+    implementation("com.pantrix.analytics:pantrix-compose-navigation3:1.0.1")
 
     // Peer dependencies you must provide:
     implementation(platform("androidx.compose:compose-bom:<your-bom>"))
@@ -599,8 +599,8 @@ Jetpack Glance** (the module declares Glance `compileOnly`):
 
 ```kotlin
 dependencies {
-    debugImplementation("com.pantrix.analytics:pantrix-widget:1.0.0")
-    releaseImplementation("com.pantrix.analytics:pantrix-widget-noop:1.0.0")
+    debugImplementation("com.pantrix.analytics:pantrix-widget:1.0.1")
+    releaseImplementation("com.pantrix.analytics:pantrix-widget-noop:1.0.1")
 
     // Peer dependency you must provide (debug only — release links the no-op twin):
     debugImplementation("androidx.glance:glance-appwidget:<your-version>")
@@ -621,8 +621,7 @@ Force a refresh from code with `PantrixWidget.refresh(context)`.
 
 ## 17. Storage encryption
 
-Data is stored app-private (already OS-sandboxed); encryption is **defense-in-depth**. The mode is
-fixed at first init.
+Data is stored app-private (already OS-sandboxed); encryption is **defense-in-depth**.
 
 | Mode | Encrypts | You must also provide |
 | --- | --- | --- |
@@ -640,6 +639,10 @@ PantrixConfig(token = "px_…", url = "https://…") {
 SQLCipher is `compileOnly` in the SDK. If the mode asks for it and the library is missing, the SDK stays off
 and says why in Logcat; the app is not affected.
 
+An update of your app can change the mode. Between `DATABASE` and `FULL` nothing is lost. Between `NONE` and one of them the
+SDK starts a new database, since the old file cannot be read in the other form: events that were not sent yet are lost, also a
+crash among them. The `installId`, the user and the user's properties stay.
+
 If the phone loses the Keystore key, or the file is damaged, the SDK starts a new database and goes on
 recording. The unsent events in the old one are lost.
 
@@ -650,8 +653,9 @@ phone, starts with a new `installId` and without a user, whatever `allowBackup` 
 
 - The event database is in `noBackupFilesDir`, which Android never backs up.
 - Two preferences files, `pntrx_prefs.xml` and `pntrx_secure.xml`, do go into the backup of an app that has
-  it on. The SDK drops them when they come back. They hold the `installId`, the user id and the user
-  properties (encrypted with `FULL`). Only the app can keep them out of the backup itself:
+  it on. The SDK drops them when they come back. They hold the `installId`, the user id, the user properties and
+  the last known state of the phone, such as its network and language (all but the `installId` encrypted with
+  `FULL`). Only the app can keep them out of the backup itself:
 
 ```xml
 <!-- res/xml/data_extraction_rules.xml, android:dataExtractionRules in the manifest (Android 12 and later) -->
@@ -701,7 +705,7 @@ readable.
 // app/build.gradle.kts
 plugins {
     id("com.android.application")
-    id("com.pantrix.gradle") version "1.0.0"
+    id("com.pantrix.gradle") version "1.0.1"
 }
 
 pantrix {
@@ -799,6 +803,7 @@ Pantrix.init(
 | --- | --- |
 | Nothing comes from a service or receiver | It runs in a process of its own (`android:process`), where the SDK does not work; see [Apps with more than one process](#apps-with-more-than-one-process). |
 | Nothing is collected | `Pantrix.init` not called, or `autoStart(false)` without `start()`. Look in Logcat for `Pantrix is disabled:` (tag `Pantrix`): it names a wrong `url` or `token`, also with logging off. Set `enableLogging(true)` to see the other SDK logs. |
+| Events are collected but do not arrive | With `enableLogging(true)`, Logcat says why (tag `Pantrix`): `Failed to export batch …: the server answered 401: it does not accept the SDK key`, for example. The events wait on the device and are sent once the server takes them. |
 | The build says that a module was compiled with an incompatible version of Kotlin | The app's Kotlin is older than 2.2. |
 | `2 files found with path 'META-INF/versions/9/OSGI-INF/MANIFEST.MF'` | An add-on of OkHttp 5 that your app uses (`logging-interceptor`, `okhttp-sse`) and `jspecify` both have this file, and an older Android Gradle plugin (8.9.1, for example) does not choose. In `android { }`: `packaging { resources.excludes += "META-INF/versions/9/OSGI-INF/MANIFEST.MF" }`. |
 | `Missing class okhttp3.internal.Util` in a release build | A part of OkHttp in your app is still version 4, often through Ktor before 3.3: add `implementation(platform("com.squareup.okhttp3:okhttp-bom:5.4.0"))`. |
