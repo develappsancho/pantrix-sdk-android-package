@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pantrix.analytics",
+    "module": "pantrix-gradle-plugin",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-gradle-plugin-1.0.1.jar",
+          "url": "pantrix-gradle-plugin-1.0.1.jar",
+          "size": 91887,
+          "sha512": "a00e9291dda3903351c4bbf565b7c1d823a65be00470467830a0b3ecbdf4ebc9c548aa373a7eba4dbba469f6d51e2cab87b38531125293f329e67b4ef5f35af2",
+          "sha256": "49686f2cb88e3c2e4f699097bd498a859ddb271483889045a2b943527581d9d4",
+          "sha1": "697fa380e2b63f710fb6d899b6996b289b96f1cf",
+          "md5": "661825b240c7900ac3c0df30e090ac8c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-gradle-plugin-1.0.1.jar",
+          "url": "pantrix-gradle-plugin-1.0.1.jar",
+          "size": 91887,
+          "sha512": "a00e9291dda3903351c4bbf565b7c1d823a65be00470467830a0b3ecbdf4ebc9c548aa373a7eba4dbba469f6d51e2cab87b38531125293f329e67b4ef5f35af2",
+          "sha256": "49686f2cb88e3c2e4f699097bd498a859ddb271483889045a2b943527581d9d4",
+          "sha1": "697fa380e2b63f710fb6d899b6996b289b96f1cf",
+          "md5": "661825b240c7900ac3c0df30e090ac8c"
+        }
+      ]
+    }
+  ]
+}

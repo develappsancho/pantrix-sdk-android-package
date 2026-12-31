@@ -1,0 +1,83 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pantrix.analytics",
+    "module": "pantrix-ktor",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-ktor-1.0.1.aar",
+          "url": "pantrix-ktor-1.0.1.aar",
+          "size": 18553,
+          "sha512": "bf528b7585c70e4b5de15890e12af05ce2a002204c9f1dcdd57061def9547623a512e8e02ffe36c36d87a30a19eecb58c846b9eb6de4edf9041ba69b6b983ec7",
+          "sha256": "bfe511324504a3dc962970195af43711fe7c892055430207498f8dfdb9eeca66",
+          "sha1": "9932acf15ed0d1904999ec9819c95dbceed20b8f",
+          "md5": "fc3ebcadfd336d60ff2b782be987f6ea"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-ktor-1.0.1.aar",
+          "url": "pantrix-ktor-1.0.1.aar",
+          "size": 18553,
+          "sha512": "bf528b7585c70e4b5de15890e12af05ce2a002204c9f1dcdd57061def9547623a512e8e02ffe36c36d87a30a19eecb58c846b9eb6de4edf9041ba69b6b983ec7",
+          "sha256": "bfe511324504a3dc962970195af43711fe7c892055430207498f8dfdb9eeca66",
+          "sha1": "9932acf15ed0d1904999ec9819c95dbceed20b8f",
+          "md5": "fc3ebcadfd336d60ff2b782be987f6ea"
+        }
+      ]
+    }
+  ]
+}

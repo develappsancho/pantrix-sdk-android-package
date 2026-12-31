@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pantrix.analytics",
+    "module": "pantrix-compose-navigation",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-compose-navigation-1.0.1.aar",
+          "url": "pantrix-compose-navigation-1.0.1.aar",
+          "size": 8666,
+          "sha512": "9877c59caf6c848dd0101534004ddf9ede05b8d012708d842f6583bb605f3af40690235c589fc1c838175ad4ed5f0250f54eec8764d3fa126408e031ff57698d",
+          "sha256": "7e79e66193218d576d66b80d7cbb0fd41c34f28e55a5d5350fb998e92d164d90",
+          "sha1": "41ac4c55b8caef174d1c8b076bd5b5916e64f393",
+          "md5": "377173809bb5ee7caace708a6cbafd6e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-compose-navigation-1.0.1.aar",
+          "url": "pantrix-compose-navigation-1.0.1.aar",
+          "size": 8666,
+          "sha512": "9877c59caf6c848dd0101534004ddf9ede05b8d012708d842f6583bb605f3af40690235c589fc1c838175ad4ed5f0250f54eec8764d3fa126408e031ff57698d",
+          "sha256": "7e79e66193218d576d66b80d7cbb0fd41c34f28e55a5d5350fb998e92d164d90",
+          "sha1": "41ac4c55b8caef174d1c8b076bd5b5916e64f393",
+          "md5": "377173809bb5ee7caace708a6cbafd6e"
+        }
+      ]
+    }
+  ]
+}

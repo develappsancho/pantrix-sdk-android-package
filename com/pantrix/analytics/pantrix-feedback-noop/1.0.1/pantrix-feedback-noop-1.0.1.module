@@ -1,0 +1,76 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.pantrix.analytics",
+    "module": "pantrix-feedback-noop",
+    "version": "1.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-feedback-noop-1.0.1.aar",
+          "url": "pantrix-feedback-noop-1.0.1.aar",
+          "size": 4774,
+          "sha512": "1ac1616d54bc375c3bd342142580fde6a748b2e3da459980d405f6f94e9f0fe5293dfd327d4023c94a5a9c39490220f33b2db0fedfd51dc8bb280f1de99eb51d",
+          "sha256": "3932ede44886330585633e6a98587b461004f07e138ae8a8e5c105c6d33095b6",
+          "sha1": "41dc3c2ab0a03b0e6fac3e7b04c3c4dca78a2a95",
+          "md5": "67b8d07593b0e77bde615565a5ca3d7e"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pantrix-feedback-noop-1.0.1.aar",
+          "url": "pantrix-feedback-noop-1.0.1.aar",
+          "size": 4774,
+          "sha512": "1ac1616d54bc375c3bd342142580fde6a748b2e3da459980d405f6f94e9f0fe5293dfd327d4023c94a5a9c39490220f33b2db0fedfd51dc8bb280f1de99eb51d",
+          "sha256": "3932ede44886330585633e6a98587b461004f07e138ae8a8e5c105c6d33095b6",
+          "sha1": "41dc3c2ab0a03b0e6fac3e7b04c3c4dca78a2a95",
+          "md5": "67b8d07593b0e77bde615565a5ca3d7e"
+        }
+      ]
+    }
+  ]
+}
